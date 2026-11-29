@@ -3,6 +3,7 @@ title: "Accueil"
 order: 0
 in_menu: true
 ---
+## en HTML
 <p class="encart"> Let s Rétro</p> 
 
 Article Sur cette astronaute française qui brille
@@ -22,4 +23,15 @@ Article Sur cette astronaute française qui brille
   <a href="{{post.url | relative_url}}"> Lire l'article ➞ </a>
 </article>
 <hr />
+
+## en Markdown
+**LibreOffice Calc**
+
+Exemple de calendrier perpétuel en francais:
+  - calcul approximatif de la date de la nouvelle lune ne fonctionne toujours pas
+  - ajout d'un jeu de Bingo
+
+N oubliez pas d activer les macros et une JRE installée
+!(file)[calendrier.ods]
+
 {% endfor %} 
