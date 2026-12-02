@@ -32,6 +32,6 @@ Exemple de calendrier perpétuel en francais:
   - ajout d'un jeu de Bingo
 
 N oubliez pas d activer les macros et une JRE installée
-![en construction](calendrier.odt)
+![en construction](calendrier.odt.png)
 
 {% endfor %} 
