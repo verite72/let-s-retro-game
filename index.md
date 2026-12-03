@@ -23,7 +23,7 @@ Article Sur cette astronaute française qui brille
   <a href="{{post.url | relative_url}}"> Lire l'article ➞ </a>
 </article>
 <hr />
-% endfor %} 
+{% endfor %} 
 
 ## en Markdown
 **LibreOffice Calc**
@@ -34,6 +34,4 @@ Exemple de calendrier perpétuel en francais:
 
 Nécessite paramètres/activer les macros + javascript
 
-![en construction](calendrier.odt.png)
-
-{ 
+![en construction](calendrier.odt.png) 
