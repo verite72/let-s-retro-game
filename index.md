@@ -23,6 +23,7 @@ Article Sur cette astronaute française qui brille
   <a href="{{post.url | relative_url}}"> Lire l'article ➞ </a>
 </article>
 <hr />
+% endfor %} 
 
 ## en Markdown
 **LibreOffice Calc**
@@ -31,7 +32,8 @@ Exemple de calendrier perpétuel en francais:
   - calcul approximatif de la date de la nouvelle lune ne fonctionne toujours pas
   - ajout d'un jeu de Bingo
 
-N oubliez pas d activer les macros et une JRE installée
+Nécessite paramètres/activer les macros + javascript
+
 ![en construction](calendrier.odt.png)
 
-{% endfor %} 
+{ 
