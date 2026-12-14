@@ -13,15 +13,15 @@ blog_index: true
   <h2>
     <a href="{https://www.lemonde.fr/sciences/article/2022/11/23/l-astronaute-francaise-sophie-adenot-integre-la-nouvelle-promotion-de-l-agence-spatiale-europeenne_6151278_1650684.html}"> {l-astronaute-francaise-sophie-adenot-integre-la-nouvelle-promotion-de-l-agence-spatiale-europeenne} </a>
   </h2>
-
-  <a href="{{post.url | relative_url}}"> Lire l'article ➞ </a>
 </article>
 <article class="blog-item">
+ 
+<article class="Louis Pouzin">
   <h2>
-    {{ post.le nouvel internet}
-https://www.librealire.org/l-europe-numerique-c-est-maintenant-louis-pouzin-fic-2017}
-  </h2>
-
-  <a href="{{post.url | relative_url}}"> Lire l'article <span aria-hidden="true">➞</span></a>
+<a href="
+{"https://www.librealire.org/l-europe-numerique-c-est-maintenant-louis-pouzin-fic-2017}" > {le nouvel internet souverain out!}" 
+</a>
+</h2>
 </article>
+<article class="blog-item">
 {% endfor %} 
