@@ -1,7 +1,7 @@
 ---
-layout: page
-title: Articles
-permalink: /articles/
+title: "Articles"
+order: 1
+in_menu: true
 blog_index: true
 ---
 <aside>
@@ -12,10 +12,11 @@ blog_index: true
 {% for post in site.posts %}
 <article class="blog-item">
   <h2>
-    {{ post.title }}
+    {{ post.le nouvel internet}
+https://www.librealire.org/l-europe-numerique-c-est-maintenant-louis-pouzin-fic-2017}
   </h2>
 
   <a href="{{post.url | relative_url}}"> Lire l'article <span aria-hidden="true">➞</span></a>
 </article>
 <hr />
-{% endfor %}
+{% endfor %} 
