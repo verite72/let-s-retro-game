@@ -1,7 +1,7 @@
 ---
 title: "Anciennes Infos"
 order: 4
-in_menu: true
+in_menu: false
 ---
 ## Aide Création de site Internet des 
 
